@@ -1,0 +1,33 @@
+import {clear, clouds, mist, rain, thunder, noResult, thunderRain, snow } from "../assets"
+export const hourlyData =[
+    {
+      id:"card-1",
+      time:"16:00",
+      img:clear,
+      temp:"23.4°C"
+    },
+     {
+      id:"card-2",
+      time:"19:00",
+      img:mist,
+      temp:"24.2°C"
+    },
+     {
+      id:"card-3",
+      time:"20:00",
+      img:rain,
+      temp:"25°C"
+    },
+     {
+      id:"card-4",
+      time:"21:00",
+      img:thunder,
+      temp:"22.4°C"
+    },
+     {
+      id:"card-5",
+      time:"21:00",
+      img:clouds,
+      temp:"22.4°C"
+    }
+]
